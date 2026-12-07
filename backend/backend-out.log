@@ -1,0 +1,15 @@
+npm notice run campusconnect-backend@1.0.0 dev
+npm notice run ts-node-dev --respawn --transpile-only src/index.ts
+[INFO] 11:42:26 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+Error: listen EADDRINUSE: address already in use :::4000
+    at Server.setupListenHandle [as _listen2] (node:net:2009:16)
+    at listenInCluster (node:net:2066:12)
+    at Server.listen (node:net:2171:7)
+    at app.listen (D:\Minor Project\CampusConnect\backend\node_modules\express\lib\application.js:635:24)
+    at Object.<anonymous> (D:\Minor Project\CampusConnect\backend\src\index.ts:27:5)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1871:14)
+    at Module._compile (D:\Minor Project\CampusConnect\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\Prath\AppData\Local\Temp\ts-node-dev-hook-9595744841372005.js:69:33)
+    at node:internal/modules/cjs/loader:2002:10
+    at require.extensions..jsx.require.extensions..js (C:\Users\Prath\AppData\Local\Temp\ts-node-dev-hook-9595744841372005.js:114:20)
+[ERROR] 11:42:26 Error: listen EADDRINUSE: address already in use :::4000

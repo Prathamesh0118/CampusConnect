@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-50;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+}
+
+.glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-slate-800/80 shadow-xl rounded-2xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-campus-blue via-campus-purple to-campus-pink px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-campus-purple/30 transition hover:shadow-campus-pink/40 hover:-translate-y-0.5 disabled:opacity-60 disabled:hover:translate-y-0;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-700/80 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-slate-800/60 transition;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-800 bg-slate-900/60 px-3 py-2 text-sm text-slate-50 shadow-inner shadow-slate-950/40 focus:border-campus-purple focus:outline-none focus:ring-1 focus:ring-campus-purple/70;
+}
+
+.tag {
+  @apply inline-flex items-center rounded-full bg-slate-800/70 px-2.5 py-0.5 text-[11px] font-medium text-slate-200;
+}
+

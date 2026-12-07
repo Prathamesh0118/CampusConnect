@@ -1,0 +1,5 @@
+npm notice run campusconnect-backend@1.0.0 dev
+npm notice run ts-node-dev --respawn --transpile-only src/index.ts Project\CampusConnect\backend-dev.log
+[INFO] 11:41:08 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+CampusConnect backend running on http://localhost:4000
+Registration confirmed for user test.student@university.edu to event 4

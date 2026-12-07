@@ -1,0 +1,23 @@
+[INFO] 19:38:03 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:31:01 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\auth.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:31:18 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\events.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:32:01 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:35:20 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:35:33 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:41:24 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\events.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:41:53 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+[ERROR] 20:41:54 ⨯ Unable to compile TypeScript:
+src/routes/recommendations.ts(5410,61): error TS1005: ']' expected.
+
+[INFO] 20:46:17 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+CampusConnect backend running on http://localhost:4000
+[INFO] 20:48:17 Restarting: D:\Minor Project\CampusConnect\backend\src\routes\recommendations.ts has been modified
+CampusConnect backend running on http://localhost:4000
+Registration confirmed for user 2303051050814@paruluniversity.ac.in to event 6

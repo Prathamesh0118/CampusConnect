@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         Int      @id @default(autoincrement())
+  name       String
+  email      String   @unique
+  password   String
+  /// "STUDENT" or "ADMIN"
+  role       String   @default("STUDENT")
+  /// Division (e.g. A, B, C) - required for students before QR generation
+  division   String?
+  /// Unique roll number - required for students before QR generation
+  rollNumber String?  @unique
+  department String?
+  semester   Int?
+  interests  String?
+  skills     String?
+  createdAt  DateTime @default(now())
+  events     Event[]  @relation("OrganizerEvents")
+  registrations Registration[]
+}
+
+model Event {
+  id            Int            @id @default(autoincrement())
+  title         String
+  description   String
+  location      String
+  startTime     DateTime
+  endTime       DateTime
+  capacity      Int?
+  category      String?
+  department    String?
+  skills        String?
+  eligibility   String?
+  createdAt     DateTime       @default(now())
+  organizer     User           @relation("OrganizerEvents", fields: [organizerId], references: [id])
+  organizerId   Int
+  registrations Registration[]
+}
+
+model Registration {
+  id         Int       @id @default(autoincrement())
+  createdAt  DateTime  @default(now())
+  /// "PENDING", "CONFIRMED", "CANCELLED"
+  status     String    @default("CONFIRMED")
+  attended   Boolean   @default(false)
+  user       User      @relation(fields: [userId], references: [id])
+  userId     Int
+  event      Event     @relation(fields: [eventId], references: [id])
+  eventId    Int
+}
